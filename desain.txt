@@ -1,0 +1,90 @@
+Baik, Aril 👍
+Berikut alur desain website Curriculum Vitae (CV) seperti pada gambar yang kamu kirimkan — tanpa kode, hanya konsep dan struktur desainnya agar sama persis seperti contoh.
+
+🎨 Konsep Umum Desain
+    • Tema Warna:
+        ◦ Latar utama: Coklat muda (tan beige)
+        ◦ Panel kiri: Coklat sedikit lebih gelap
+        ◦ Header: Beige terang
+        ◦ Teks: Hitam pekat
+        ◦ Foto profil: Lingkaran abu-abu muda
+
+🧩 Struktur Halaman Utama
+1. Header (Bagian Atas)
+    • Tinggi: ±80px
+    • Warna latar: Beige terang
+    • Isi:
+        ◦ Nama lengkap: “Hevyna Azalya Putri” (atau sesuai data user)
+        ◦ Font: sans-serif, ukuran besar (sekitar 22–24px)
+        ◦ Diletakkan di kiri atas dengan padding ±20px
+
+2. Body Terbagi Dua Kolom
+Kiri (Sidebar Navigasi)
+    • Lebar: ±25% dari halaman
+    • Warna: Coklat muda sedikit gelap
+    • Isi vertikal:
+        ◦ Foto Profil
+            ▪ Berbentuk lingkaran di bagian atas (±100–120px diameter)
+            ▪ Warna dasar abu muda (jika belum ada foto)
+            ▪ Teks tengah: “photo”
+        ◦ Menu Navigasi (Vertikal)
+            ▪ Diletakkan di bawah foto
+            ▪ Font kecil, warna hitam, tanpa background
+            ▪ Jarak antar item ±10–15px
+            ▪ Menu:
+                1. Identitas
+                2. Pendidikan
+                3. Pengalaman
+                4. Organisasi
+                5. Keahlian
+            ▪ Saat menu diklik, konten di kolom kanan berubah sesuai bagian yang dipilih
+
+Kanan (Konten Utama)
+    • Lebar: ±75% dari halaman
+    • Warna latar: Coklat lebih terang (seperti gambar)
+    • Isi:
+        ◦ Judul Bagian di kiri atas (misal: “Identitas”)
+        ◦ Di bawahnya menampilkan isi dari halaman yang dipilih (identitas, pengalaman, dsb.)
+    • Garis Vertikal Tipis memisahkan antara sidebar kiri dan area konten kanan
+
+🗂️ Halaman / Konten yang Ditampilkan
+Setiap menu di sidebar menampilkan isi berikut di area kanan:
+1. Identitas
+    • Nama lengkap
+    • Tempat, tanggal lahir
+    • Alamat
+    • Email
+    • Nomor telepon
+2. Pendidikan
+    • Riwayat pendidikan formal (SMA, universitas, dll.)
+    • Dapat ditampilkan dalam daftar atau tabel sederhana
+3. Pengalaman
+    • Riwayat pekerjaan, magang, atau proyek
+    • Disusun vertikal, dengan tahun di sebelah kiri dan deskripsi di kanan
+4. Organisasi
+    • Nama organisasi, posisi, dan periode aktif
+    • Ditampilkan dalam format list rapi
+5. Keahlian
+    • Daftar keahlian (misal: HTML, CSS, Photoshop, Public Speaking)
+    • Dapat disajikan sebagai bullet list atau bar skill horizontal
+
+💾 Struktur Database (MySQL “mycv”)
+Struktur tabel-tabel yang sesuai desain:
+    1. identitas – menyimpan data pribadi
+        ◦ id, nama, ttl, alamat, email, telepon, foto
+    2. pendidikan – riwayat pendidikan
+        ◦ id, jenjang, institusi, tahun_mulai, tahun_selesai
+    3. pengalaman – pengalaman kerja/proyek
+        ◦ id, posisi, tempat, deskripsi, tahun_mulai, tahun_selesai
+    4. organisasi – riwayat organisasi
+        ◦ id, nama_organisasi, jabatan, tahun_mulai, tahun_selesai
+    5. keahlian – daftar keahlian
+        ◦ id, nama_keahlian, tingkat
+
+💡 Interaksi Navigasi
+    • Saat pengguna mengklik menu di sidebar:
+        ◦ Konten kanan berganti sesuai kategori (tanpa reload penuh).
+        ◦ Transisi bisa menggunakan efek fade sederhana.
+    • Navigasi tetap terlihat (sidebar tidak berpindah).
+
+Apakah kamu ingin saya bantu lanjutkan dengan wireframe layout visual (tanpa code, seperti gambar sketsa) untuk mempermudah kamu melihat posisi elemen-elemen desainnya?
